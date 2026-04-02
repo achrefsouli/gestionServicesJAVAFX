@@ -20,8 +20,8 @@ import java.util.List;
 import java.util.ResourceBundle;
 
 public class ReservationsController implements Initializable {
-    // user connectedUser=new user("achref","souli","admin");
-    user connectedUser=new user("achref","souli","admin");
+    user connectedUser=new user("achref","souli","user");
+   // user connectedUser=new user("achref","souli","admin");
     @FXML
     private FlowPane cardsContainer;
     @FXML

@@ -76,7 +76,9 @@ public class AddReservationController {
     public void setIdService(int id){this.idService = id;}
 
 
-    user connectedUser=new user("achref","souli","admin");
+    user connectedUser=new user("achref","souli","user");
+    //user connectedUser=new user("achref","souli","user");
+
     @FXML
     void AddReservation(ActionEvent event) {
         if (isInputValid()) {
